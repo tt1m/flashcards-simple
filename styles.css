@@ -1,0 +1,54 @@
+.hidden {
+    display: none;
+}
+
+.active {
+    display:block;
+}
+
+#counter-container {
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+#counter-container.hidden {
+    display: none;
+}
+
+#flashcard {
+    width: 10rem;
+    height: 10rem;
+    text-align: center;
+}
+
+#add-message, #edit-message {
+    display: none;
+}
+
+#add-message.active, #edit-message.active {
+    display: block;
+}
+
+.container.active {
+    display: flex;
+}
+.container {
+    display: none;
+    flex-direction: column;
+    background-color: darkslategrey;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.draggable-item {
+    display:grid;
+    grid-template-columns: 1fr auto;
+    padding: 1rem;
+    background-color: white;
+    color: black;
+}
+
+.draggable-item.dragging {
+    opacity: .5;
+}

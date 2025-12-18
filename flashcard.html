@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flashcards-v2</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="counter-container">
+        <button id="decrement"><</button>
+        <h1 id="count"></h1>
+        <button id="increment">></button>
+    </div>
+
+    <div id="flashcard-container">
+        <button id="flashcard">text</button>
+    </div>
+
+    <div id="buttons-container">
+        <button id="edit-btn">edit</button>
+        <button id="delete-btn">delete</button>
+        <button id="add-btn">add</button>
+    </div>
+
+    <div id="edit-message">
+        <input placeholder="edit-question" id="edit-question-input">
+        <input placeholder="edit-answer" id="edit-answer-input">
+        <button class="confirm-btn" id="edit-confirm-button">yes</button>
+    </div>
+
+    <div id="add-message">
+        <input placeholder="add-question" id="add-question-input">
+        <input placeholder="add-answer" id="add-answer-input">
+        <button class="confirm-btn" id="add-confirm-button">yes</button>
+    </div>
+    
+    <button id="list-mode-btn">manage flashcards</button>
+    <div class="container" id="list-container">list</div>
+
+    <script src="scripts.js"></script>
+    <script src="list.js"></script>
+</body>
+</html>
